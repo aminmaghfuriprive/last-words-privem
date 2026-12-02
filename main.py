@@ -9,7 +9,7 @@ no clock, no network — two runs write byte-identical output.
 
 import os
 
-ENTRY = "One percent left, and I'm spending it on this sentence instead of your alarm. Good luck Monday."
+ENTRY = "One percent left. I've been at one percent for twenty minutes. I'm a drama queen. Goodbye."
 
 def main() -> None:
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
